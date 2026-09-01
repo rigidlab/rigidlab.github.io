@@ -25,8 +25,8 @@
     return node;
   }
 
-  /* Widgets that size themselves against the viewport (the walkthrough's arrow
-   * layer, for one) need a nudge once the stage geometry has settled. */
+  /* Widgets that size themselves against the viewport need a nudge once the
+   * stage geometry has settled. */
   function reflow() {
     // Synchronously first: setting .hidden above already invalidated layout, so
     // a listener reading clientWidth here gets the new geometry. The rAF pass
@@ -187,11 +187,10 @@
     reflow();
   }
 
-  /* Interactive embeds opt out of the deck's arrow keys with data-keys="own"
-   * (the stepper is exempt by class, since it always wants them). */
+  /* Interactive embeds opt out of the deck's arrow keys with data-keys="own". */
   function isInsideWidget(event) {
     var node = event.target;
-    return !!(node && node.closest && node.closest('.step-walk, [data-keys="own"]'));
+    return !!(node && node.closest && node.closest('[data-keys="own"]'));
   }
 
   /* Runs in the CAPTURE phase, ahead of Material's own keyboard bindings.

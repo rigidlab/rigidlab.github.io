@@ -80,13 +80,16 @@ extra:
 extra_css:
   - stylesheets/extra.css
   - stylesheets/present.css
-  - stylesheets/walkthrough.css
 
+# MathJax is vendored (v3.2.2) rather than loaded from a CDN: a floating
+# `mathjax@3` URL resolves to whatever the latest 3.x build is at page load,
+# which is third-party code executing on this origin with no integrity check.
+# The fonts under javascripts/output/ are part of that vendored copy - MathJax
+# resolves them relative to its own script, so they have to sit alongside it.
 extra_javascript:
   - javascripts/mathjax.js
-  - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
+  - javascripts/tex-mml-chtml.js
   - javascripts/present.js
-  - javascripts/walkthrough.js
 
 # Plugins
 plugins:

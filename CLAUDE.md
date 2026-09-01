@@ -6,9 +6,9 @@ MkDocs Material static site. Source in `docs/`, config in `mkdocs.yml`.
   project, written directly in that file (not the blog plugin)
 - `docs/projects/posts/<slug>/` still holds each project's images, referenced
   from `projects/index.md` as `posts/<slug>/<file>`
-- `docs/stylesheets/` — `extra.css` (site tweaks), plus `present.css`, `walkthrough.css`
+- `docs/stylesheets/` — `extra.css` (site tweaks), plus `present.css`
 - `docs/javascripts/` — `mathjax.js` (math config), `present.js` (slide mode),
-  `walkthrough.js` (step viewer)
+  and the vendored MathJax runtime (`tex-mml-chtml.js` + `output/` fonts)
 
 ## Nav tabs
 Home | Projects | Blog
@@ -19,7 +19,10 @@ Home | Projects | Blog
   blog plugin.
 - Post URLs derive from the H1 title, not the folder name
 - Google Analytics: G-V55C7EE2NV
-- MathJax via `extra_javascript`
+- MathJax is **vendored**, not loaded from a CDN — `docs/javascripts/tex-mml-chtml.js`
+  (v3.2.2) plus its fonts under `docs/javascripts/output/`. MathJax resolves font
+  paths relative to its own script, so that `output/` tree has to stay next to it.
+  To upgrade, re-download both from `unpkg.com/mathjax@<exact-version>/es5/`.
 - glightbox plugin for image lightboxes
 
 ## Writing a blog post
@@ -50,10 +53,6 @@ well; a wall of prose makes a poor slide.
 Opt a page out even if it has `##`s (e.g. `##` used just for section breaks,
 not slide-worthy content) by tagging any element with `.no-present`, e.g.
 `# Heading {: .no-present }`.
-
-### Step walkthroughs
-`walkthrough.js` renders chess-style steppers from hand-written JSON in
-`docs/data/`. Embed with `<div class="step-walk" data-name="<name>"></div>`.
 
 ## Dev
 - `uv sync` — deps in `pyproject.toml`, `uv.lock` committed
