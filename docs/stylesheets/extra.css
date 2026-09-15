@@ -6,9 +6,9 @@
 }
 
 /* Grid card cover images: fixed height, cropped to fill, so cards with
-   different source aspect ratios (screenshot vs. photo) line up evenly. */
-.md-typeset .grid.cards > ul > li > p:first-child img,
-.md-typeset .grid.cards > ul > li > img:first-child {
+   different source aspect ratios (screenshot vs. photo) line up evenly.
+   Not tied to position - the card title sits above the image. */
+.md-typeset .grid.cards > ul > li > p img {
   height: 180px;
   width: 100%;
   object-fit: cover;
