@@ -1,0 +1,89 @@
+/* solarized.css - Solarized Dark colour scheme (ethanschoonover.com/solarized).
+   Selected by `scheme: solarized-dark` in mkdocs.yml. Material only ships
+   `default` and `slate`, so every variable slate sets has to be set here too;
+   anything missing falls back to the light scheme. */
+[data-md-color-scheme="solarized-dark"] {
+  color-scheme: dark;
+
+  --sol-base03: #002b36;
+  --sol-base02: #073642;
+  --sol-base01: #586e75;
+  --sol-base00: #657b83;
+  --sol-base0: #839496;
+  --sol-base1: #93a1a1;
+  --sol-base2: #eee8d5;
+  --sol-yellow: #b58900;
+  --sol-orange: #cb4b16;
+  --sol-blue: #268bd2;
+  --sol-cyan: #2aa198;
+  --sol-green: #859900;
+
+  /* Header and tabs */
+  --md-primary-fg-color: var(--sol-base02);
+  --md-primary-fg-color--light: var(--sol-base01);
+  --md-primary-fg-color--dark: #00212b;
+  --md-primary-bg-color: var(--sol-base2);
+  --md-primary-bg-color--light: var(--sol-base1);
+
+  /* Hover and focus */
+  --md-accent-fg-color: var(--sol-yellow);
+  --md-accent-fg-color--transparent: #b589001a;
+  --md-accent-bg-color: var(--sol-base03);
+  --md-accent-bg-color--light: #002b36b3;
+
+  /* Page. Body text is base1 (Solarized's emphasis tone) rather than base0,
+     which only just reaches 4.5:1 on base03. */
+  --md-default-fg-color: var(--sol-base1);
+  --md-default-fg-color--light: var(--sol-base0);
+  --md-default-fg-color--lighter: var(--sol-base01);
+  --md-default-fg-color--lightest: #93a1a126;
+  --md-default-bg-color: var(--sol-base03);
+  --md-default-bg-color--light: #002b36b3;
+  --md-default-bg-color--lighter: #002b364d;
+  --md-default-bg-color--lightest: #002b361f;
+
+  /* Code */
+  --md-code-fg-color: var(--sol-base1);
+  --md-code-bg-color: var(--sol-base02);
+  --md-code-bg-color--light: #073642e6;
+  --md-code-bg-color--lighter: #0736428a;
+  --md-code-hl-color: var(--sol-yellow);
+  --md-code-hl-color--light: #b5890026;
+  --md-code-hl-number-color: var(--sol-cyan);
+  --md-code-hl-special-color: var(--sol-orange);
+  --md-code-hl-function-color: var(--sol-blue);
+  --md-code-hl-constant-color: var(--sol-yellow);
+  --md-code-hl-keyword-color: var(--sol-green);
+  --md-code-hl-string-color: var(--sol-cyan);
+  --md-code-hl-name-color: var(--md-code-fg-color);
+  --md-code-hl-operator-color: var(--sol-base0);
+  --md-code-hl-punctuation-color: var(--sol-base0);
+  --md-code-hl-comment-color: var(--sol-base00);
+  --md-code-hl-generic-color: var(--sol-base0);
+  --md-code-hl-variable-color: var(--sol-blue);
+
+  /* Content */
+  --md-typeset-color: var(--md-default-fg-color);
+  --md-typeset-a-color: var(--sol-cyan);
+  --md-typeset-kbd-color: #0b4452;
+  --md-typeset-kbd-accent-color: #125365;
+  --md-typeset-kbd-border-color: #00212b;
+  --md-typeset-mark-color: #b5890059;
+  --md-typeset-table-color: #93a1a133;
+  --md-typeset-table-color--light: #93a1a10d;
+  --md-admonition-fg-color: var(--md-default-fg-color);
+  --md-admonition-bg-color: var(--md-default-bg-color);
+  --md-warning-fg-color: var(--sol-base03);
+  --md-warning-bg-color: var(--sol-yellow);
+
+  /* Footer */
+  --md-footer-fg-color: var(--sol-base2);
+  --md-footer-fg-color--light: var(--sol-base1);
+  --md-footer-fg-color--lighter: var(--sol-base0);
+  --md-footer-bg-color: var(--sol-base02);
+  --md-footer-bg-color--dark: #00212b;
+
+  --md-shadow-z1: 0 0.2rem 0.5rem #0000000d, 0 0 0.05rem #0000001a;
+  --md-shadow-z2: 0 0.2rem 0.5rem #00000040, 0 0 0.05rem #00000040;
+  --md-shadow-z3: 0 0.2rem 0.5rem #0006, 0 0 0.05rem #00000059;
+}

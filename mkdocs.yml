@@ -5,21 +5,27 @@ theme:
   name: material
   favicon: media/rigidlab.svg
   logo: media/rigidlab.svg
+  # The first entry is the default for new visitors. No `media` queries: with
+  # them, the visitor's OS setting would pick the scheme instead.
   palette:
-    - media: "(prefers-color-scheme: light)"
-      scheme: default
-      primary: teal
-      accent: deep orange
+    - scheme: solarized-dark
+      primary: custom
+      accent: custom
       toggle:
         icon: material/weather-night
         name: Switch to dark mode
-    - media: "(prefers-color-scheme: dark)"
-      scheme: slate
+    - scheme: slate
       primary: teal
       accent: deep orange
       toggle:
         icon: material/weather-sunny
         name: Switch to light mode
+    - scheme: default
+      primary: teal
+      accent: deep orange
+      toggle:
+        icon: material/palette
+        name: Switch to Solarized Dark
 
   features:
     - content.code.copy
@@ -78,6 +84,7 @@ extra:
     property: G-V55C7EE2NV
 
 extra_css:
+  - stylesheets/solarized.css
   - stylesheets/extra.css
   - stylesheets/present.css
 
