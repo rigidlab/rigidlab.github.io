@@ -87,3 +87,74 @@
   --md-shadow-z2: 0 0.2rem 0.5rem #00000040, 0 0 0.05rem #00000040;
   --md-shadow-z3: 0 0.2rem 0.5rem #0006, 0 0 0.05rem #00000059;
 }
+
+/* Outlines, in the style of VS Code's high contrast themes: every surface gets
+   a visible cyan edge, and hover/focus turns it yellow. Header, tabs and code
+   use box-shadow so the extra line does not shift the layout. */
+[data-md-color-scheme="solarized-dark"] {
+  --sol-outline: #2aa198b3;
+  --md-typeset-table-color: #2aa19880;
+}
+
+[data-md-color-scheme="solarized-dark"] .md-typeset .grid.cards > ul > li,
+[data-md-color-scheme="solarized-dark"] .md-typeset table:not([class]),
+[data-md-color-scheme="solarized-dark"] .present-toggle,
+[data-md-color-scheme="solarized-dark"] .present__btn {
+  border-color: var(--sol-outline);
+}
+
+[data-md-color-scheme="solarized-dark"] .md-typeset .grid.cards > ul > li hr {
+  border-color: #2aa19880;
+}
+
+[data-md-color-scheme="solarized-dark"] .md-typeset pre > code {
+  box-shadow: inset 0 0 0 1px var(--sol-outline);
+}
+
+[data-md-color-scheme="solarized-dark"] .md-typeset :not(pre) > code {
+  box-shadow: inset 0 0 0 1px #2aa19859;
+}
+
+[data-md-color-scheme="solarized-dark"] .md-tabs {
+  box-shadow: inset 0 -1px var(--sol-outline);
+}
+
+/* Material adds --shadow once the tabs have scrolled away. */
+[data-md-color-scheme="solarized-dark"] .md-header--shadow {
+  box-shadow: 0 1px var(--sol-outline);
+}
+
+[data-md-color-scheme="solarized-dark"] .md-footer,
+[data-md-color-scheme="solarized-dark"] .present__bar {
+  border-top: 1px solid var(--sol-outline);
+}
+
+[data-md-color-scheme="solarized-dark"] .md-typeset .grid.cards > ul > li:is(:hover, :focus-within),
+[data-md-color-scheme="solarized-dark"] .present-toggle:hover,
+[data-md-color-scheme="solarized-dark"] .present__btn:hover:not(:disabled) {
+  border-color: var(--md-accent-fg-color);
+}
+
+/* outline, not box-shadow: the focused input's own background would cover it. */
+[data-md-color-scheme="solarized-dark"] .md-search__form {
+  outline: 1px solid var(--sol-outline);
+  outline-offset: -1px;
+}
+
+[data-md-color-scheme="solarized-dark"] .md-search__form:focus-within,
+[data-md-color-scheme="solarized-dark"] .md-search__form .md-search__input:focus {
+  outline: 1px solid var(--md-accent-fg-color);
+  outline-offset: -1px;
+}
+
+/* Drawn outside the panel, whose scrolling contents cover its inner edge. */
+[data-md-color-scheme="solarized-dark"] .md-search__form:focus-within + .md-search__output {
+  outline: 1px solid var(--md-accent-fg-color);
+}
+
+/* Below this width Material hides the tabs, so the header carries the line. */
+@media screen and (max-width: 76.2344em) {
+  [data-md-color-scheme="solarized-dark"] .md-header {
+    box-shadow: 0 1px var(--sol-outline);
+  }
+}
