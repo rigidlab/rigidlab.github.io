@@ -119,8 +119,10 @@
   box-shadow: inset 0 -1px var(--sol-outline);
 }
 
-/* Boxed tabs. The padding moves from the item to the link so the box has room,
-   and the list shifts so the first box lines up with the page content. */
+/* Only the active tab is boxed; the others keep a transparent border so the
+   text does not shift between pages. The padding moves from the item to the
+   link so the box has room, and the list shifts so the first box lines up with
+   the page content. */
 [data-md-color-scheme="solarized-dark"] .md-tabs__list {
   margin-left: 0.8rem;
 }
@@ -132,19 +134,14 @@
 [data-md-color-scheme="solarized-dark"] .md-tabs__link {
   margin-top: 0.4rem;
   padding: 0.3rem 0.6rem;
-  border: 1px solid var(--sol-outline);
+  border: 1px solid transparent;
   border-radius: 0.1rem;
   line-height: 1.2;
-  opacity: 1;
 }
 
 [data-md-color-scheme="solarized-dark"] .md-tabs__item--active .md-tabs__link {
   border-color: var(--sol-cyan);
   background: var(--sol-base03);
-}
-
-[data-md-color-scheme="solarized-dark"] .md-tabs__link:is(:hover, :focus-visible) {
-  border-color: var(--md-accent-fg-color);
 }
 
 /* Material adds --shadow once the tabs have scrolled away. */
