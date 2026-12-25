@@ -2,13 +2,13 @@
   <title>rigidlab - double pendulum</title>
   <g fill="none" stroke="#000" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
     <!-- fixed ground -->
-    <path d="M9 17.5H39"/>
-    <path d="M9 17.5l6.5-6.5M16.8 17.5l6.5-6.5M24.7 17.5l6.5-6.5M32.5 17.5l6.5-6.5"/>
+    <path d="M20.8 17.5H50.8"/>
+    <path d="M20.8 17.5l6.5-6.5M28.6 17.5l6.5-6.5M36.5 17.5l6.5-6.5M44.3 17.5l6.5-6.5"/>
     <!-- links: the first is shorter so both look equal once the ground line
          and masses cover their ends -->
-    <path d="M19.5 17.5L28 35.6L49.6 48.1"/>
+    <path d="M31.3 17.5L39.8 35.6L18.2 48.1"/>
   </g>
   <!-- masses -->
-  <circle cx="28" cy="35.6" r="7"/>
-  <circle cx="49.6" cy="48.1" r="7"/>
+  <circle cx="39.8" cy="35.6" r="7"/>
+  <circle cx="18.2" cy="48.1" r="7"/>
 </svg>
