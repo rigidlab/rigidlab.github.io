@@ -3,7 +3,7 @@ site_description: Robotics, simulation, and things I build to understand a probl
 site_url: https://rigidlab.github.io/
 theme:
   name: material
-  favicon: media/rigidlab.svg
+  favicon: media/favicon.svg
   logo: media/rigidlab.svg
   # The first entry is the default for new visitors. No `media` queries: with
   # them, the visitor's OS setting would pick the scheme instead.

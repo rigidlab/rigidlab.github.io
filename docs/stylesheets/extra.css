@@ -1,5 +1,5 @@
-/* The logo is Inkscape output with hard-coded black strokes, which disappear
-   against the teal header in both colour schemes. Invert it to white. */
+/* The logo is drawn in black, which disappears against the header in every
+   colour scheme. Invert it to white. */
 .md-header__button.md-logo img,
 .md-header__button.md-logo svg {
   filter: invert(1);
